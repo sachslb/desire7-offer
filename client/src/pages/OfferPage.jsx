@@ -152,7 +152,7 @@ export default function OfferPage() {
 
             <a
               className="mapBtn"
-              href="https://maps.google.com/?q=Indian+Oil+Petroleum+883+Perody+Chamber+New+Vijaya+Bank+Layout+Bengaluru"
+              href="https://maps.app.goo.gl/RgjoVj7t4XufuvzE6"
               target="_blank"
               rel="noreferrer"
             >
@@ -178,7 +178,7 @@ export default function OfferPage() {
 
             <a
               className="mapBtn"
-              href="https://maps.google.com/?q=81/1-1+14th+Main+Begur+Road+Hongasandra+Bengaluru"
+              href="https://maps.app.goo.gl/qgqxAaBZf4bYZDD4A"
               target="_blank"
               rel="noreferrer"
             >
