@@ -141,10 +141,7 @@ export default function OfferPage() {
             <h3>🏬 Store 1</h3>
 
             <p>
-              Indian Oil Petroleum
-              <br />
-              883 Perody Chamber
-              <br />
+              
               New Vijaya Bank Layout
               <br />
               Bengaluru – 560076
@@ -165,12 +162,10 @@ export default function OfferPage() {
             <h3>🏬 Store 2</h3>
 
             <p>
-              81/1-1, 14th Main
-              <br />
+              
               Begur Road
               <br />
-              Near Holy Family Church
-              <br />
+              
               Hongasandra
               <br />
               Bengaluru – 560114
@@ -185,6 +180,27 @@ export default function OfferPage() {
               🗺 Open Google Maps
             </a>
           </div>
+
+          {/* Store 1 */}
+          <div className="storeCard">
+            <h3>🏬 Store 3</h3>
+
+            <p>
+              
+              DEVARACHIKKANAHALLI
+              <br />
+              Bengaluru – 560076
+            </p>
+
+            <a
+              className="mapBtn"
+              href="https://maps.app.goo.gl/Mef4MFbR3KBu5iSS7"
+              target="_blank"
+              rel="noreferrer"
+            >
+              🗺 Open Google Maps
+            </a>
+          </div>
         </div>
       </section>
 
@@ -192,13 +208,13 @@ export default function OfferPage() {
       <section className="contact">
         <h2>Need Help?</h2>
 
-        <a className="callBtn" href="tel:08722952589">
-          📞 Call : 08722952589
+        <a className="callBtn" href="tel:09148497789">
+          📞 Call : 09148497789
         </a>
 
         <a
           className="whatsappBtn"
-          href="https://wa.me/918722952589"
+          href="https://wa.me/9148497789"
           target="_blank"
           rel="noreferrer"
         >
@@ -212,7 +228,7 @@ export default function OfferPage() {
           🎁 Get 10% OFF
         </a>
 
-        <a href="tel:08722952589">
+        <a href="tel:09148497789">
           📞 Call Now
         </a>
 
